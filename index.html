@@ -10,13 +10,15 @@
 <meta property="og:description" content="You are invited to the wedding of Arjita &amp; Devesh · 1 March 2027 · Bettiah, Bihar">
 <meta property="og:image" content="https://YOUR-LINK-HERE/images/preview.jpg">
 <meta name="theme-color" content="#2e0f07">
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Kalam:wght@400;700&family=Cormorant+Garamond:wght@500;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<!-- Only used when a guest adds the page to the phone home screen: opens it full screen -->
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Kalam:wght@400;700&family=Cormorant+Garamond:wght@500;700&family=Tiro+Devanagari+Hindi&family=Amita:wght@400;700&family=Gotu&family=Kurale&family=Sahitya:wght@400;700&family=Eczar:wght@400;700&family=Playpen+Sans+Deva:wght@400;700&family=Laila:wght@400;700&family=Halant:wght@400;700&family=Sarpanch:wght@400;700&family=Imperial+Script&family=Mea+Culpa&family=Lavishly+Yours&family=Rouge+Script&family=Tangerine:wght@400;700&family=Dynalight&family=Ephesis&family=Great+Vibes&family=Passions+Conflict&family=Luxurious+Script&family=Miss+Fajardose&family=Updock&family=Love+Light&family=Cherish&family=Ruthie&family=Lovers+Quarrel&family=Beau+Rivage&family=MonteCarlo&family=Italianno&family=Bpmf&family=Zhi+Kai+Std&family=Noto+Serif+Dives+Akuru&family=Noto+Sans+Math&family=Noto+Sans&family=SignWriting&family=Hind+Mysuru&display=swap" rel="stylesheet">
 
 <!--
 =====================================================================
  FILES THIS PAGE NEEDS (keep this folder structure, same as index.html)
-   images/envelope-flap.webp   images/envelope-pocket.webp   images/card-start.webp
-   images/border.jpg           images/ganeshji.png           images/moment-1.jpg … moment-4.jpg
+   images/envelope-flap.webp   images/envelope-pocket.webp
+   images/border.jpg           images/ganeshji.webp           images/moment-1.jpg … moment-4.jpg
    music/track_1.mp3 (intro, plays during the envelope opening)
    music/track_2.mp3 (main, loops after the invitation appears)
 =====================================================================
@@ -28,10 +30,10 @@
    Underline: only section headlines use one; set --hd-line:none to remove it.
    ===================================================================== */
 :root{
- --ink:#4A1F10; --gold:#B8862B; --accent:#A8324A; --sub:#6B4A2A; --bgb:#e1a247;          /* main theme colours; --bgb = colour that fills any blank strip under the border picture */
- --script:'Dancing Script','Kalam',cursive;                                 /* calligraphy look (Kalam covers Hindi) */
+ --ink:#4A1F10; --gold:#B8862B; --accent:#A8324A; --sub:#6B4A2A; --pk:#eea407;          /* main theme colours; --pk = envelope-pocket colour: fills gaps in the envelope and any space above the border on tall phones */
+ --script:'Dancing Script','Sarpanch',cursive;                                 /* calligraphy look (Sarpanch covers Hindi) */
  --serif:'Cormorant Garamond','Tiro Devanagari Hindi',serif;               /* plain elegant look */
- --dev:'Tiro Devanagari Hindi',serif;                                       /* Devanagari */
+ --dev:'Amita','Tiro Devanagari Hindi',serif;                                       /* Hindi default */
  /* Shri Ganeshay Namah        */ --gn-f:var(--dev);   --gn-s:18px; --gn-c:var(--gold);  --gn-w:400; --gn-i:normal;
  /* Section headlines          */ --hd-f:var(--script);--hd-s:30px; --hd-c:var(--ink);   --hd-w:700; --hd-i:normal; --hd-line:2px solid var(--gold);
  /* Invitation lines           */ --ln-f:var(--script);--ln-s:21px; --ln-c:var(--ink);   --ln-w:500; --ln-i:normal;
@@ -46,8 +48,39 @@
  /* Envelope bottom texts: hosted by / host name / family / address */ --hb-s:16px; --hn-s:21px; --hn-c:var(--accent); --hf-s:19px; --ha-s:15px;
  /* "Swipe up to open" hint     */ --sw-s:17px; --sw-c:#4A1F10;
  /* Event card headings (celebrations) */ --eh-s:23px; --eh-c:var(--accent);
+ /* Host family list (Delighted to Welcome You) */ --hl-s:24px; --hl-c:var(--ink);
  /* Optional fancy heading underline (see guide); keep none for a plain line */ --hd-img:none;
 }
+/* Hindi typography: Amita for general copy, Gotu for names, Kurale for envelope copy.
+   English typography remains on the original Dancing Script / Cormorant Garamond / Kalam stacks. */
+html[lang="hi"] .t-gn,
+html[lang="hi"] .t-hd,
+html[lang="hi"] .t-ln,
+html[lang="hi"] .t-am,
+html[lang="hi"] .t-dt,
+html[lang="hi"] .t-sm,
+html[lang="hi"] .hl,
+html[lang="hi"] .c h3,
+html[lang="hi"] .ch,
+html[lang="hi"] .cd div,
+html[lang="hi"] .bn a,
+html[lang="hi"] .bn button,
+html[lang="hi"] input,
+html[lang="hi"] textarea,
+html[lang="hi"] .st{font-family:'Sahitya','Tiro Devanagari Hindi',serif}
+html[lang="hi"] .t-nm,
+html[lang="hi"] .hl,
+html[lang="hi"] .hn{font-family:'Gotu','Tiro Devanagari Hindi',sans-serif}
+html[lang="hi"] .t-ev,
+html[lang="hi"] .wi{font-family:'Kurale','Tiro Devanagari Hindi',serif}
+html[lang="hi"] .t-ev .t-nm,
+html[lang="hi"] .pair .t-nm{font-family:'Gotu','Tiro Devanagari Hindi',sans-serif}
+/* Date/time/countdown numerals use Latin digits in both languages so Imperial Script can render them.
+   Hindi words still fall back to Amita; Imperial Script has no Devanagari glyphs. */
+html[lang="en"] .t-date,
+html[lang="en"] .cd b{font-family:'Imperial Script','Cormorant Garamond',serif}
+html[lang="hi"] .t-date,
+html[lang="hi"] .cd b{font-family:'Imperial Script','Amita','Tiro Devanagari Hindi',serif;font-variant-numeric:lining-nums}
 .t-gn{font:var(--gn-i) var(--gn-w) var(--gn-s)/1.3 var(--gn-f);color:var(--gn-c)}
 .t-hd{font:var(--hd-i) var(--hd-w) var(--hd-s)/1.2 var(--hd-f);color:var(--hd-c);display:inline-block;border-bottom:var(--hd-line);border-image:var(--hd-img);padding:0 4px 3px;margin:0 0 14px}
 .wi{font-size:var(--wi-s);color:var(--wi-c);margin-bottom:8px}   /* "Wedding Invitation" on the flap */
@@ -59,24 +92,27 @@
 .t-ev{font:var(--ev-i) var(--ev-w) var(--ev-s)/1.25 var(--ev-f);color:var(--ev-c)}
 .hb{font-size:var(--hb-s)}.hn{font-size:var(--hn-s);color:var(--hn-c)}.hf{font-size:var(--hf-s)}.ha{font-size:var(--ha-s)}   /* envelope bottom texts */
 
-/* ---------- Page frame: phone-width column (never wider than 430px) ---------- */
+/* ---------- Page frame: fixed phone-width columns (.col, never wider than 430px) + ONE normal page scroll, so the browser's top and bottom bars can collapse ---------- */
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#1c0904;overflow:hidden}
+html,body{margin:0;background:#1c0904}
+html{scrollbar-width:none}html::-webkit-scrollbar{display:none}   /* hide the page scroll bar */
+body.lock{overflow:hidden}   /* the script adds "lock" while the envelope plays on its own */
 p{margin:.3em 0}
-#app{position:relative;width:min(100vw,430px);height:100dvh;margin:auto;overflow:hidden;background:var(--bgb);container-type:size;--H:100dvh}
-/* --H = height of the 9:16 artwork once scaled to fill the screen; all text positions below are fractions of --H so they stay on the right spot of the pictures */
-@supports(width:1cqw){#app{--H:max(100cqh,177.78cqw)}}
+.col{position:fixed;top:0;bottom:0;left:50%;width:min(100vw,430px);transform:translateX(-50%);container-type:size;overflow:hidden}   /* fixed phone-width column; "cq" units measure it (1cqw = 1% of its width) */
 
 /* ---------- Divider mark between sections (SVG embroidery) ---------- */
 .dv{display:block;width:200px;height:22px;margin:30px auto}
 
-/* ---------- Live invitation (scrolling page) ---------- */
-#bg{position:absolute;left:0;top:0;width:100%;height:auto;display:block}   /* border: fitted to the width, pinned to the top; the bottom is cropped (short screens) or shows the --bgb colour (very tall screens) */   /* fixed border picture */
-#sc{position:absolute;inset:0;overflow-y:auto;padding:0 19% 130px;text-align:center;scrollbar-width:none;touch-action:pan-y;
- /* content fades under the top drapes / bottom rangoli. --f is set by JS (0 at top of page, 1 after scrolling) */
- -webkit-mask-image:linear-gradient(transparent calc(var(--f,0)*4%),#000 calc(var(--f,0)*13%),#000 87%,transparent 95%);
- mask-image:linear-gradient(transparent calc(var(--f,0)*4%),#000 calc(var(--f,0)*13%),#000 87%,transparent 95%)}
-#sc::-webkit-scrollbar{display:none}
+/* ---------- Live invitation: border fixed behind, text in normal page flow in front ---------- */
+:root{--bd:url(images/border.jpg)}
+.bgl{position:absolute;inset:0;background:var(--bd) center bottom/100% auto no-repeat var(--pk)}   /* border: fitted to the width, pinned to the BOTTOM; space left above on tall phones is filled with the envelope-pocket colour --pk */
+.wrap{position:relative;z-index:1;width:min(100vw,430px);margin:0 auto;container-type:inline-size}   /* the invitation text is part of the normal page: the page itself scrolls */
+.pad{padding:0 19% 130px;text-align:center}   /* text stays 19% away from the side flowers (change 19% to adjust) */
+#bg{z-index:0}
+.ov{z-index:2;pointer-events:none;opacity:var(--f,0);-webkit-mask-image:linear-gradient(#000 7%,transparent 16%);mask-image:linear-gradient(#000 7%,transparent 16%)}   /* top copy of the border over the text; --f (set by the script) is 0 at the top of the page and 1 after scrolling, so Ganesh is not covered at the start */
+.ov.bt{opacity:1;-webkit-mask-image:linear-gradient(transparent 84%,#000 93%);mask-image:linear-gradient(transparent 84%,#000 93%)}   /* bottom copy: text slides beneath the rangoli */
+#sp{display:none}body.intro #sp{display:block;height:170vh}body.intro #sc{display:none}   /* during the envelope the page is just a tall spacer to scroll */
+.hl{font:var(--nm-i) var(--nm-w) var(--hl-s)/1.5 var(--nm-f);color:var(--hl-c);margin:4px 0}   /* names in the host list (section 9) */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
 .c{background:rgba(255,247,224,.62);border:1px solid rgba(184,134,43,.55);border-radius:16px;padding:14px 12px;margin:14px 0}
 .c h3{margin:0 0 4px;font:700 23px/1.2 var(--script);color:var(--ink)}
@@ -93,39 +129,42 @@ p{margin:.3em 0}
 input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px 0;border:1px solid var(--gold);border-radius:10px;background:rgba(255,255,255,.7);color:var(--ink)}
 .st{display:flex;align-items:center;justify-content:center;gap:14px;font:700 22px var(--serif);color:var(--ink)}
 .st button{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);background:#fff8e6;font-size:20px;color:var(--ink)}
-.fb{position:absolute;top:12px;z-index:90;width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,248,225,.88);font-size:15px;color:var(--ink);cursor:pointer}
-#cv{position:absolute;inset:0;z-index:40;pointer-events:none}   /* falling petals layer */
+.fb{position:absolute;top:12px;pointer-events:auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,248,225,.88);font-size:15px;color:var(--ink);cursor:pointer}
+#cv{position:absolute;inset:0;width:100%;height:100%}#ui{z-index:60;pointer-events:none}   /* #cv = falling petals layer; #ui = top layer holding petals and the two round buttons */
 
-/* ---------- Opening envelope (stage) ---------- */
-#st{position:absolute;inset:0;z-index:50;background:radial-gradient(circle at 50% 35%,#6a2a16,#2a0d06);perspective:1400px;perspective-origin:50% 0;touch-action:none;overflow:hidden;cursor:grab}
-.ly{position:absolute;inset:0;will-change:transform,opacity}
-.ly>img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}#Lc{background:var(--bgb)}#Lc>img{height:auto;object-fit:fill}   /* card = same fit-to-width picture as the live border */
-#Lf{transform-origin:50% 0;z-index:3}#Lp{z-index:2}#Lc{z-index:1}
+/* ---------- Opening envelope (stage): flap pinned to the TOP, pocket pinned to the BOTTOM, both fitted to the width ---------- */
+#st{z-index:50;background:var(--pk);perspective:1400px;perspective-origin:50% 0}   /* layer 4 (bottom): solid pocket colour, fills any gap between flap and pocket */
+.ly{position:absolute;left:0;right:0;will-change:transform,opacity}
+.ly>img{display:block;width:100%;height:auto}   /* each picture is scaled to the full width */
+.ly>img.gi{position:absolute;left:50%;top:3.7cqw;width:auto;height:30.5cqw;transform:translateX(-50%)}   /* Ganesh on the start card (same place as in section 1) */
+#Lf{top:0;transform-origin:50% 0;z-index:3}   /* layer 1: flap, pinned to the top, turns about its top edge */
+#Lp{bottom:0;z-index:2}                         /* layer 2: pocket, pinned to the bottom */
+#Lc{top:0;bottom:0;z-index:1;overflow:hidden}   /* layer 3: start card = border (pinned bottom) + Ganesh */
 .tx{position:absolute;left:8%;right:8%;text-align:center}
-.top{top:calc(var(--H)*.07)}.bot{top:calc(var(--H)*.71)}
+.top{top:12.4cqw}.bot{top:126.2cqw}   /* text positions measured in % of the page width (cqw): .top on the flap, .bot on the pocket */
 .gnm{position:absolute;left:0;right:0;top:35.9cqw;text-align:center}   /* Shri Ganeshay Namah under the Ganesh picture */
-#sw{position:absolute;left:60px;right:60px;top:calc(var(--H)*.02);text-align:center;z-index:6;opacity:0;pointer-events:none;font-size:var(--sw-s);color:var(--sw-c)}
+#sw{position:absolute;left:60px;right:60px;top:3.6cqw;text-align:center;z-index:6;opacity:0;pointer-events:none;font-size:var(--sw-s);color:var(--sw-c)}
 #sw.on{animation:fd 2s ease-in-out infinite}   /* faded text that appears and goes every 2 seconds */
 @keyframes fd{0%,100%{opacity:0}50%{opacity:.65}}
 @media(prefers-reduced-motion:reduce){#sw.on{animation:none;opacity:.6}}
 </style>
 </head>
-<body>
+<body class="intro">
 <!-- Reusable embroidery divider drawn once; used between sections as <svg class="dv"><use href="#dv"/></svg> -->
 <svg width="0" height="0" style="position:absolute"><symbol id="dv" viewBox="0 0 220 24"><g fill="none" stroke="#B8862B" stroke-width="1.3" stroke-linecap="round">
 <path d="M110 5l7 7-7 7-7-7z" fill="#B8862B"/><circle cx="12" cy="12" r="2" fill="#B8862B"/><circle cx="208" cy="12" r="2" fill="#B8862B"/>
 <path id="hv" d="M98 12H62M62 12C56 3 46 3 43 9C40 15 48 17 50 12C52 8 46 7 45 10M43 12H16M62 12c-3 6-9 8-12 6"/><use href="#hv" transform="translate(220) scale(-1 1)"/></g></symbol></svg>
 
-<div id="app">
+<!-- ================= FIXED BACKGROUND: the border picture, pinned to the bottom and fitted to the width ================= -->
+<div class="col" id="bg"><div class="bgl"></div></div>
 
-<!-- ================= LIVE INVITATION (sits under the envelope until the opening finishes) ================= -->
-<img id="bg" src="images/border.jpg" alt="">          <!-- static border / background picture -->
-<main id="sc">
+<!-- ================= LIVE INVITATION: part of the normal page, so the browser bars can collapse while scrolling ================= -->
+<main id="sc" class="wrap"><div class="pad">
 
 <!-- ===== SECTION 1 START: Ganesh art + Shri Ganeshay Namah ===== -->
 <section id="s1">
  <!-- height / top gap are tuned so this lines up exactly with images/card-start.webp -->
- <img src="images/ganeshji.png" alt="Lord Ganesha" style="display:block;margin:3.7cqw auto 0;height:30.5cqw">
+ <img src="images/ganeshji.webp" alt="Lord Ganesha" style="display:block;margin:3.7cqw auto 0;height:30.5cqw">
  <p class="t-gn" style="margin-top:1.7cqw" data-t="gn"></p>
  <svg class="dv" style="margin-top:12cqw"><use href="#dv"/></svg>
 </section>
@@ -141,8 +180,8 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
  <p class="t-ln" data-t="to"></p>
  <div class="pair" data-m="&amp;"></div>                       <!-- bride / & / groom -->
  <p class="t-ln" data-t="bl"></p>
- <p class="t-dt" style="margin-top:14px" id="m-dt"></p>      <!-- date & time  (filled from the EVENTS data block) -->
- <p class="t-dt" id="m-dy"></p>                              <!-- day of week -->
+ <p class="t-dt t-date" style="margin-top:14px" id="m-dt"></p>      <!-- date & time  (filled from the EVENTS data block) -->
+ <p class="t-dt t-date" id="m-dy"></p>                              <!-- day of week -->
  <p class="t-dt" id="m-vn"></p>                              <!-- venue -->
  <p class="t-sm" id="m-ad"></p>                              <!-- venue address -->
  <svg class="dv"><use href="#dv"/></svg>
@@ -156,7 +195,7 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
  <p class="t-am" data-t="wd"></p>
  <div class="c"><h3 class="t-nm" style="font-size:30px" data-t="g"></h3><p class="t-sm" data-t="gp"></p></div>
  <h2 class="t-hd" style="margin-top:22px" data-t="cdt"></h2>
- <div class="cd"><div><b id="d">--</b><span data-t="ld"></span></div><div><b id="h">--</b><span data-t="lh"></span></div><div><b id="m">--</b><span data-t="lm"></span></div><div><b id="x">--</b><span data-t="ls"></span></div></div>
+ <div class="cd"><div><b class="t-date" id="d">--</b><span data-t="ld"></span></div><div><b class="t-date" id="h">--</b><span data-t="lh"></span></div><div><b class="t-date" id="m">--</b><span data-t="lm"></span></div><div><b class="t-date" id="x">--</b><span data-t="ls"></span></div></div>
  <svg class="dv"><use href="#dv"/></svg>
 </section>
 <!-- ===== SECTION 3 END ===== -->
@@ -214,41 +253,58 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
 </section>
 <!-- ===== SECTION 8 END ===== -->
 
-<!-- ===== SECTION 9 START: Credit button ===== -->
-<section id="s9">
- <div class="bn"><a href="https://aavjoo.in/" target="_blank" rel="noopener" data-t="cr"></a></div>   <!-- change the link here -->
+<!-- ===== SECTION 9 START: Delighted to Welcome You (host family members, one under the other) ===== -->
+<section id="s9" class="rv">
+ <h2 class="t-hd" data-t="hw"></h2>
+ <div id="HL"></div>   <!-- the names are built by hosts() from the HOST list in the script -->
+ <svg class="dv"><use href="#dv"/></svg>
 </section>
 <!-- ===== SECTION 9 END ===== -->
-</main>
 
-<!-- ================= FALLING PETALS LAYER (drawn by petals() in the script) ================= -->
-<canvas id="cv"></canvas>
+<!-- ===== SECTION 10 START: Credit button ===== -->
+<section id="s10">
+ <div class="bn"><a href="https://aavjoo.in/" target="_blank" rel="noopener" data-t="cr"></a></div>   <!-- change the link here -->
+</section>
+<!-- ===== SECTION 10 END ===== -->
+</div></main>
 
-<!-- ================= OPENING ENVELOPE (stack: card at the bottom, pocket, flap on top) ================= -->
-<div id="st">
- <!-- Layer 3 (bottom): the card, identical to the start of the live page -->
- <div class="ly" id="Lc"><img src="images/card-start.webp" alt=""><p class="gnm t-gn" data-t="gn"></p></div>
- <!-- Layer 2: envelope pocket + "Joyfully hosted by" texts (move with the pocket) -->
+<!-- Top and bottom copies of the border painted OVER the text: the text appears to slide beneath the drapes (top) and the rangoli (bottom) -->
+<div class="col ov" id="ot"><div class="bgl"></div></div>
+<div class="col ov bt" id="ob"><div class="bgl"></div></div>
+
+<!-- Intro spacer: while the envelope plays, the page itself is scrollable (this is what makes the browser bars collapse) -->
+<div id="sp"></div>
+
+<!-- ================= TOP LAYER FOR BUTTONS AND PETALS ================= -->
+<div class="col" id="ui">
+ <canvas id="cv"></canvas>   <!-- falling petals are drawn here by petals() in the script -->
+ <!-- Buttons: language switch (left) and music mute (right) -->
+ <button class="fb" id="lg" style="left:12px">हिं</button><button class="fb" id="mu" style="right:12px">🔊</button>
+</div>
+
+<!-- ================= OPENING ENVELOPE: flap (top) → pocket → start card → solid pocket-coloured background ================= -->
+<div class="col" id="st">
+ <!-- Layer 3: the start card = border (pinned to the bottom) + Ganesh, identical to the start of the live page -->
+ <div class="ly" id="Lc"><div class="bgl"></div><img class="gi" src="images/ganeshji.webp" alt=""><p class="gnm t-gn" data-t="gn"></p></div>
+ <!-- Layer 2: envelope pocket (pinned to the bottom, fitted to the width) + "Joyfully hosted by" texts (move with the pocket) -->
  <div class="ly" id="Lp"><img src="images/envelope-pocket.webp" alt="">
   <div class="tx bot"><p class="t-ev hb" data-t="hb"></p><p class="t-ev hn" data-t="hn"></p><p class="t-ev hf" data-t="hf"></p><p class="t-ev ha" data-t="ha"></p></div></div>
- <!-- Layer 1 (top): envelope flap + "Wedding Invitation / bride weds groom" texts (move with the flap) -->
+ <!-- Layer 1 (top): envelope flap (pinned to the top, fitted to the width) + "Wedding Invitation / bride weds groom" texts (move with the flap) -->
  <div class="ly" id="Lf"><img src="images/envelope-flap.webp" alt="">
   <div class="tx top"><p class="t-hd wi" data-t="wi"></p><div class="pair" data-m="w"></div></div></div>
  <p id="sw" class="t-ev" data-t="sw"></p>   <!-- faded "Swipe up to open" hint (appears 4 s after launch) -->
 </div>
+<!-- Layer 4 (bottom) is the solid colour of the #st box itself: the pocket colour --pk fills any gap -->
 
-<!-- Buttons: language switch (left) and music mute (right) -->
-<button class="fb" id="lg" style="left:12px">हिं</button><button class="fb" id="mu" style="right:12px">🔊</button>
 <!-- Music: track_1 plays during the opening, track_2 loops afterwards (cross-faded with Web Audio) -->
 <audio id="a1" src="music/track_1.mp3" preload="auto"></audio>
-<audio id="a2" src="music/track_2.mp3" preload="auto" loop></audio>
-</div>
+<audio id="a2" src="music/track_2.mp3" preload="none" loop></audio>
 
 <script>
 /* =====================================================================
    SWITCH PANEL — set a section to false to hide it (the code stays, it just doesn't run)
    ===================================================================== */
-const SHOW={intro:true,music:true,petals:true,s1:true,s2:true,s3:true,s4:true,s5:true,s6:true,s7:true,s8:true,s9:true};
+const SHOW={intro:true,immersive:true,music:true,petals:true,s1:true,s2:true,s3:true,s4:true,s5:true,s6:true,s7:true,s8:true,s9:true,s10:false};   /* immersive = ask for full screen on the first touch */
 const RSVP_WHATSAPP='919468820351';        /* country code + number, no + or spaces */
 const WEDDING_TIME='2027-03-01T18:30:00+05:30';   /* countdown target */
 const DUR_HOURS=3;                         /* length of each calendar entry (hours) */
@@ -260,7 +316,7 @@ const DUR_HOURS=3;                         /* length of each calendar entry (hou
    ===================================================================== */
 const A1='Anand Nagar, Bagaha-1, Bagaha, West Champaran, Bihar - 845101',A1h='आनंद नगर, बगहा-1, बगहा, पश्चिम चंपारण, बिहार - 845101';
 const MAP_HOME='https://www.google.com/maps/place/27%C2%B006%2720.3%22N+84%C2%B004%2739.6%22E/@27.1055681,84.0769862,19z/data=!4m4!3m3!8m2!3d27.105645!4d84.077666';
-const MAP_HOTEL='https://www.google.com/maps/place/Hotel+Meena+Residential+Palace/@26.7805673,84.5605224,17z';
+const MAP_HOTEL='https://www.google.com/maps/place/Hotel+Meena+Residential+Palace/@26.7805625,84.5605224,587m/data=!3m1!1e3!4m9!3m8!1s0x39936b000b5b1113:0xdd225eeaba946dd5!5m2!4m1!1i2!8m2!3d26.7805625!4d84.5630973!16s%2Fg%2F11wwv0x213?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D';
 const EV=[
  {id:'h',n:['Mehandi, Haldi &amp; Katha Matkor','मेहंदी, हल्दी एवं कथा मटकोर'],d:[2027,2,28],t:[18,0],dr:['Any traditional dress in yellow or orange','पीले या नारंगी रंग का कोई भी पारंपरिक परिधान'],v:['',''],a:[A1,A1h],m:MAP_HOME},
  {id:'v',n:['Shubh Vivah','शुभ विवाह'],d:[2027,3,1],t:[18,30],dr:['Any traditional dress','कोई भी पारंपरिक परिधान'],v:['Hotel Meena Residential Palace','होटल मीना रेज़िडेंशियल पैलेस'],a:['Barwat Pasraien, Machlilok, Bettiah, Bihar - 845438','बरवत पसरैन, मछलीलोक, बेतिया, बिहार - 845438'],m:MAP_HOTEL},
@@ -273,8 +329,8 @@ const T={
  /* envelope screen */ wi:['Wedding Invitation','विवाह निमंत्रण'],sw:['Swipe up to open','खोलने के लिए ऊपर स्वाइप करें'],hb:['Joyfully hosted by','सहर्ष आयोजक'],hn:['Jitendra Kumar Yadav','जितेंद्र कुमार यादव'],hf:['Yadav Family','यादव परिवार'],ha:['Bagaha, West Champaran, Bihar','बगहा, पश्चिम चंपारण, बिहार'],
  /* names */ b:['Arjita','अर्जिता'],g:['Devesh','देवेश'],wd:['weds','संग'],
  /* section 1 */ gn:['॥ श्री गणेशाय नमः ॥','॥ श्री गणेशाय नमः ॥'],
- /* section 2 */ sv:['Shubh Vivah','शुभ विवाह'],w1:['With hearts full of joy,','अत्यंत हर्ष के साथ,'],yf:['Yadav Family','यादव परिवार की ओर से'],inv:['invites','सस्नेह निमंत्रण'],sf:['Sharma Family','शर्मा परिवार को'],to:['to grace the sacred union of','पावन विवाह-समारोह में पधारने हेतु'],
-  bl:['with your gracious presence and shower them with your love and blessings as they embark on their beautiful journey together','आपकी गरिमामयी उपस्थिति और स्नेह-आशीर्वाद के साथ, जब वे अपने सुंदर जीवन-सफ़र की शुरुआत करें'],
+ /* section 2 */ sv:['Shubh Vivah','शुभ विवाह'],w1:['With hearts full of joy,','अत्यंत हर्ष के साथ,'],yf:['Yadav Family','यादव परिवार की ओर से'],inv:['invites','सस्नेह निमंत्रण'],sf:['You and your family','आपको और आपके परिवार को'],to:['to grace the sacred union of','नवविवाहित जोड़े के पवित्र मिलन की शोभा बढ़ाने हेतु|'],
+  bl:['with your gracious presence and shower them with your love and blessings as they embark on their beautiful journey together','आपकी गरिमामयी उपस्थिति और स्नेह-आशीर्वाद के साथ अपने सुंदर जीवन-सफ़र की शुरुआत करें'],
  /* section 3 */ fm:['With the blessings of our families','परिवारजनों के आशीर्वाद से'],bp:['Daughter of Shri Shambhu Narayan &amp; Shrimati Anita Sinha','पुत्री श्री शंभु नारायण एवं श्रीमती अनीता सिन्हा'],gp:['Son of Shri Jitendra Kumar &amp; Shrimati Neeta Devi','पुत्र श्री जितेंद्र कुमार एवं श्रीमती नीता देवी'],
   cdt:['Counting down to the wedding','विवाह में शेष समय'],ld:['Days','दिन'],lh:['Hours','घंटे'],lm:['Minutes','मिनट'],ls:['Seconds','सेकंड'],
  /* section 4 */ cel:['The celebrations','उत्सव कार्यक्रम'],dr:['Directions','मार्ग'],cal:['Google Calendar','गूगल कैलेंडर'],ics:['iPhone (.ics)','आईफ़ोन (.ics)'],dc:['Dress','परिधान'],at:['At our home','हमारे निवास पर'],
@@ -282,21 +338,24 @@ const T={
  /* section 7 */ rs:['Will you join us?','क्या आप पधारेंगे?'],rd:['Kindly reply by 25 February 2027','कृपया 25 फ़रवरी 2027 तक उत्तर दें'],pl:['Please select from the below','कृपया नीचे से चुनें'],
   ya:['We would be delighted to join you','हमें आपके साथ सम्मिलित होने में अत्यंत हर्ष होगा'],na:['Sending our love and blessings from afar','दूर से स्नेह और आशीर्वाद भेज रहे हैं'],
   gc:['Number of guests','अतिथियों की संख्या'],fn:['Tap the functions you will attend','जिन कार्यक्रमों में आएँगे चुनें'],sd:['Send RSVP on WhatsApp','व्हाट्सऐप पर उत्तर भेजें'],yn:['Your name','आपका नाम'],nc:['A note for the couple','नवदंपति के लिए संदेश'],nr:['Please enter your name','कृपया अपना नाम लिखें'],ns:['Please select one option','कृपया एक विकल्प चुनें'],
- /* section 8-9 */ cl:['Your presence and blessings will make our celebration complete.','आपकी उपस्थिति और आशीर्वाद से हमारा उत्सव संपूर्ण होगा।'],sh:['Share invitation','निमंत्रण साझा करें'],cr:['created by Shreekrishna digital','Shreekrishna digital द्वारा निर्मित']};
+ /* section 8-9 */ cl:['Your presence and blessings will make our celebration complete.','आपकी उपस्थिति और आशीर्वाद से हमारा उत्सव संपूर्ण होगा।'],sh:['Share invitation','निमंत्रण साझा करें'],cr:['created by Shreekrishna digital','Shreekrishna digital द्वारा निर्मित'],hw:['Delighted to Welcome You','सस्नेह स्वागतोत्सुक']};
+/* SECTION 9 DATA — EDIT HERE: host family members shown one under the other [English, Hindi]. English spellings are exactly as supplied: please double-check them */
+const HOST=[['Shri Virenedra Prasad Yadav','श्री वीरेंद्र प्रसाद यादव'],['Shri Vinod Prashad Yadav','श्री विनोद प्रसाद यादव'],['Shri Deepak Anand','श्री दीपक आनंद'],['Shri Prabhakar Ananad','श्री प्रभाकर आनंद'],['Shri Abhishek Kumar','श्री अभिषेक कुमार'],['SuShri Ananya Yadav (Goldi)','सुश्री अनन्या यादव (गोल्डी)'],['SuShri Nandita Rani (Swati)','सुश्री नंदिता रानी (स्वाति)']];
 const SHORT=[['Mehandi / Haldi / Matkor','मेहंदी / हल्दी / मटकोर'],['Wedding','विवाह'],['Reception','स्वागत']];   /* RSVP function chips */
 
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),z=n=>String(n).padStart(2,'0');
 let L=0,G=2;                                  /* L: 0 English, 1 Hindi; G: guest count */
-Object.keys(SHOW).forEach(k=>{if(/^s\d$/.test(k)&&!SHOW[k]){const e=document.getElementById(k);e&&e.remove()}});   /* hides switched-off sections */
+Object.keys(SHOW).forEach(k=>{if(/^s\d+$/.test(k)&&!SHOW[k]){const e=document.getElementById(k);e&&e.remove()}});   /* hides switched-off sections */
 
+function hosts(){const h=$('#HL');if(h)h.innerHTML=HOST.map(n=>`<p class="hl">${n[L]}</p>`).join('')}   /* builds the host list of section 9 */
 /* ---------- language: fills every [data-t], names (bride / & / groom) and event cards ---------- */
 function lang(l){L=l;document.documentElement.lang=l?'hi':'en';
  $$('[data-t]').forEach(e=>e.innerHTML=T[e.dataset.t][L]);$$('[data-p]').forEach(e=>e.placeholder=T[e.dataset.p][L]);
  $$('.pair').forEach(e=>e.innerHTML=`<span class="t-nm">${T.b[L]}</span><span class="t-am">${e.dataset.m=='w'?T.wd[L]:'&amp;'}</span><span class="t-nm">${T.g[L]}</span>`);
  const w=EV[1];if($('#m-dt')){$('#m-dt').textContent=dstr(w,0)+', '+tstr(w);$('#m-dy').textContent=new Date(Date.UTC(...[w.d[0],w.d[1]-1,w.d[2]])).toLocaleDateString(L?'hi-IN':'en-IN',{weekday:'long',timeZone:'UTC'});$('#m-vn').textContent=w.v[L];$('#m-ad').textContent=w.a[L]}
- evs();$('#lg').textContent=l?'EN':'हिं'}
-const dstr=(e,wk)=>new Date(Date.UTC(e.d[0],e.d[1]-1,e.d[2])).toLocaleDateString(L?'hi-IN':'en-IN',wk?{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}:{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+ evs();hosts();$('#lg').textContent=l?'EN':'हिं'}
+const dstr=(e,wk)=>new Date(Date.UTC(e.d[0],e.d[1]-1,e.d[2])).toLocaleDateString(L?'hi-IN-u-nu-latn':'en-IN',wk?{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}:{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 const tstr=e=>e.t?(L?'शाम ':'')+((e.t[0]%12)||12)+':'+z(e.t[1])+(L?' बजे':' pm'):'';
 
 /* ---------- SECTION 4: event cards + calendar ---------- */
@@ -306,7 +365,7 @@ const nm=e=>e.n[0].replace('&amp;','&')+' - Arjita & Devesh';
 function gcal(e){const[a,b]=when(e);return'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(nm(e))+'&dates='+a+'/'+b+'&location='+encodeURIComponent((e.v[0]+' '+e.a[0]).trim())}
 function dl(i){const e=EV[i],[a,b]=when(e),s=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Invite//EN','BEGIN:VEVENT','UID:'+e.id+'@arjita-devesh','DTSTAMP:'+iso(new Date()),'DTSTART:'+a,'DTEND:'+b,'SUMMARY:'+nm(e),'LOCATION:'+(e.v[0]+' '+e.a[0]).trim().replace(/,/g,'\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
  const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));l.download=e.id+'.ics';l.click()}
-function evs(){const box=$('#E');if(box)box.innerHTML=EV.map((e,i)=>`<div class="c"><h3 class="eh">${e.n[L]}</h3><p class="t-dt" style="font-size:19px">${dstr(e,1)} · ${tstr(e)}</p><p class="t-sm">${e.v[L]||T.at[L]}<br>${e.a[L]}</p><p class="t-sm">${T.dc[L]}: ${e.dr[L]}</p>
+function evs(){const box=$('#E');if(box)box.innerHTML=EV.map((e,i)=>`<div class="c"><h3 class="eh">${e.n[L]}</h3><p class="t-dt t-date" style="font-size:19px">${dstr(e,1)} · ${tstr(e)}</p><p class="t-sm">${e.v[L]||T.at[L]}<br>${e.a[L]}</p><p class="t-sm">${T.dc[L]}: ${e.dr[L]}</p>
  <div class="bn"><a href="${e.m}" target="_blank" rel="noopener">📍 ${T.dr[L]}</a><a href="${gcal(e)}" target="_blank" rel="noopener">📅 ${T.cal[L]}</a><button onclick="dl(${i})">📱 ${T.ics[L]}</button></div></div>`).join('');
  const F=$('#F');if(F){const on=$$('#F .a').map(x=>x.dataset.i);F.innerHTML=EV.map((e,i)=>`<span class="ch ${!on.length||on.includes(''+i)?'a':''}" data-i="${i}">${SHORT[i][L]}</span>`).join('')}}
 
@@ -322,16 +381,15 @@ function sh(){const d={title:'Arjita & Devesh · Wedding Invitation',url:locatio
 const TG=new Date(WEDDING_TIME);
 setInterval(()=>{if(!$('#d'))return;const s=Math.max(0,Math.floor((TG-Date.now())/1e3));$('#d').textContent=Math.floor(s/86400);$('#h').textContent=z(Math.floor(s%86400/3600));$('#m').textContent=z(Math.floor(s%3600/60));$('#x').textContent=z(s%60)},1000);
 
-/* ---------- scroll effects: sections fade/slide in; top mask grows after first scroll ---------- */
-const sc=$('#sc');sc.addEventListener('scroll',()=>sc.style.setProperty('--f',Math.min(1,sc.scrollTop/120)));
-const io=new IntersectionObserver(r=>r.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{root:sc,threshold:.1});$$('.rv').forEach(e=>io.observe(e));
+/* ---------- sections fade/slide in when they enter the screen ---------- */
+const io=new IntersectionObserver(r=>r.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});$$('.rv').forEach(e=>io.observe(e));
 
 /* =====================================================================
    MUSIC — Web Audio so the cross-fade also works on iPhones. Browsers only allow sound after a touch,
    so track_1 starts with the first swipe. At the handover track_1 fades out and track_2 fades in (FADE seconds).
    ===================================================================== */
 const FADE=3;let ctx,M,G1,G2,started=0,muted=false;const a1=$('#a1'),a2=$('#a2');
-function kick(){if(!SHOW.music)return;if(!started){started=1;try{ctx=new(window.AudioContext||window.webkitAudioContext)();M=ctx.createGain();M.connect(ctx.destination);G1=ctx.createGain();G2=ctx.createGain();G2.gain.value=0;
+function kick(){if(!SHOW.music)return;if(!started){started=1;a2.preload='auto';a2.load();try{ctx=new(window.AudioContext||window.webkitAudioContext)();M=ctx.createGain();M.connect(ctx.destination);G1=ctx.createGain();G2=ctx.createGain();G2.gain.value=0;
  ctx.createMediaElementSource(a1).connect(G1).connect(M);ctx.createMediaElementSource(a2).connect(G2).connect(M)}catch(e){ctx=null}}
  if(ctx&&ctx.state!=='running')ctx.resume();if(a1.paused&&!handed)a1.play().catch(()=>{})}
 function fade(g,el,to){if(ctx){const t=ctx.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(to,t+FADE)}else el.volume=to}
@@ -340,32 +398,40 @@ $('#lg').onclick=()=>lang(1-L);
 a1.onerror=a2.onerror=()=>{};   /* missing music file: page still works silently */
 
 /* =====================================================================
-   OPENING ENVELOPE — swipe up. p = progress 0…1 follows the finger.
-     0 → 0.45  flap rotates about its top edge and fades
-     0.45 → 1  pocket slides down and fades, the card rises to the top → then the live page takes over
+   OPENING ENVELOPE — driven by the page's own scroll, so the browser's top and bottom bars collapse at the first swipe.
+   p = progress 0…1 = how far the visitor has swiped up (scrolled) / half the screen height.
+     0 → 0.45  flap swings up and outwards about its top edge and fades
+     0.2 → 1   the card rises from below; 0.45 → 0.8 the pocket slides down and fades; then the live page takes over
+   Letting go after 30% (or a simple tap) finishes the opening slowly by itself; letting go earlier springs back.
    ===================================================================== */
-const st=$('#st'),Lf=$('#Lf'),Lp=$('#Lp'),Lc=$('#Lc'),sw=$('#sw'),app=$('#app');let p=0,drag=null,busy=false,handed=false,hintT;
+const st=$('#st'),Lf=$('#Lf'),Lp=$('#Lp'),Lc=$('#Lc'),sw=$('#sw'),B=document.body;let p=0,busy=false,handed=false,touching=false,fsd=false,hintT,idleT;
+history.scrollRestoration='manual';scrollTo(0,0);   /* always start at the top, even after a reload */
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-function render(p){const f=cl(p/.45),q=cl((p-.45)/.35),c=cl((p-.45)/.5);
- Lf.style.transform=`rotateX(${f*100}deg)`;Lf.style.opacity=1-cl((f-.3)/.7);            /* FLAP: swings up and OUTWARDS (towards you) */
- Lp.style.transform=`translateY(${q*45}%)`;Lp.style.opacity=1-q;                                                  /* POCKET */
- Lc.style.transform=`translateY(${(1-ease(c))*28}%)`}                                                              /* CARD */
-function go(to){busy=true;const p0=p,dur=800+3200*Math.abs(to-p0),t0=performance.now();(function f(n){const k=cl((n-t0)/dur);p=p0+(to-p0)*ease(k);render(p);if(k<1)requestAnimationFrame(f);else{busy=false;to?finish():hint()}})(t0)}
+function render(p){const f=cl(p/.45),q=cl((p-.45)/.35),c=cl((p-.2)/.8);
+ Lf.style.transform=`rotateX(${f*100}deg)`;Lf.style.opacity=1-cl((f-.3)/.7);            /* FLAP: swings up and OUTWARDS (towards you) and fades */
+ Lp.style.transform=`translateY(${q*45}%)`;Lp.style.opacity=1-q;                       /* POCKET: slides down and fades */
+ Lc.style.transform=`translateY(${(1-ease(c))*100}%)`}                                   /* CARD: rises from below the screen to its place */
+function go(to){busy=true;B.classList.add('lock');const p0=p,dur=800+3200*Math.abs(to-p0),t0=performance.now();(function f(n){const k=cl((n-t0)/dur);p=p0+(to-p0)*ease(k);render(p);if(k<1)requestAnimationFrame(f);else{busy=false;if(to)finish();else{B.classList.remove('lock');scrollTo(0,0);hint()}}})(t0)}
 function hint(){clearTimeout(hintT);hintT=setTimeout(()=>sw.classList.add('on'),4000)}      /* swipe text starts 4 s after launch */
-function finish(){if(handed)return;handed=true;st.style.transition='opacity 1.8s';st.style.opacity=0;setTimeout(()=>st.remove(),1850);
+function settle(){if(!handed&&!busy&&!touching&&p>0)go(p>.3?1:0)}      /* finger lifted and scrolling stopped: finish opening, or spring back */
+function finish(){if(handed)return;handed=true;B.classList.remove('intro','lock');scrollTo(0,0);st.style.transition='opacity 1.8s';st.style.opacity=0;setTimeout(()=>st.remove(),1850);
  if(SHOW.music){kick();a2.currentTime=0;a2.play().catch(()=>{});fade(G1,a1,0);fade(G2,a2,1);setTimeout(()=>a1.pause(),FADE*1000+100)}
  if(SHOW.petals)petals()}
-st.addEventListener('pointerdown',e=>{if(busy||handed)return;drag={y:e.clientY,m:0};st.setPointerCapture(e.pointerId);sw.classList.remove('on');clearTimeout(hintT);kick()});
-st.addEventListener('pointermove',e=>{if(!drag)return;const d=drag.y-e.clientY;drag.m=Math.max(drag.m,Math.abs(d));p=cl(d/(app.clientHeight*.5));render(p)});
-const up=()=>{if(!drag)return;const m=drag.m;drag=null;kick();go(m<10||p>.3?1:0)};      /* a simple tap also opens it; release before 30% springs back */
-st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
-render(0);hint();if(!SHOW.intro){st.remove();handed=true;if(SHOW.petals)petals()}
+/* IMMERSIVE: on touch phones ask for full screen once, at the first touch (Android Chrome hides both bars; iPhone Safari ignores this and relies on the scroll above) */
+function fs(){if(fsd||!SHOW.immersive||!matchMedia('(pointer:coarse)').matches)return;fsd=true;const e=document.documentElement,r=e.requestFullscreen||e.webkitRequestFullscreen;try{const q=r&&r.call(e,{navigationUI:'hide'});q&&q.catch&&q.catch(()=>{})}catch(x){}}
+addEventListener('scroll',()=>{if(handed){document.documentElement.style.setProperty('--f',Math.min(1,scrollY/120));return}   /* after the opening: top fade grows with scrolling */
+ if(busy)return;p=cl(scrollY/(innerHeight*.5));render(p);if(p>0){sw.classList.remove('on');clearTimeout(hintT)}
+ clearTimeout(idleT);if(!touching)idleT=setTimeout(settle,160)},{passive:true});
+addEventListener('touchstart',()=>{touching=true},{passive:true});
+addEventListener('touchend',()=>{touching=false;kick();fs();clearTimeout(idleT);idleT=setTimeout(settle,250)},{passive:true});   /* music starts when the first swipe ends (browser rule) */
+st.addEventListener('click',()=>{if(!handed&&!busy&&p==0){kick();fs();go(1)}});   /* a simple tap also opens it */
+render(0);hint();if(!SHOW.intro){B.classList.remove('intro');st.remove();handed=true;if(SHOW.petals)petals()}
 
 /* =====================================================================
    FALLING PETALS — 4 kinds: rose (pink), marigold (orange), jasmine (white), leaf (green). Change N for more/fewer.
    ===================================================================== */
 function petals(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=$('#cv'),x=c.getContext('2d');let W,H;const N=26;
- const rz=()=>{W=c.width=app.clientWidth;H=c.height=app.clientHeight};rz();addEventListener('resize',rz);
+ const rz=()=>{W=c.width=c.clientWidth;H=c.height=c.clientHeight};rz();addEventListener('resize',rz);
  const mk=i=>({k:Math.floor(Math.random()*4),x:Math.random()*W,y:i?Math.random()*H:-20,s:7+Math.random()*6,vy:.6+Math.random()*.9,r:Math.random()*6,vr:(Math.random()-.5)*.05,ph:Math.random()*6,sw:.5+Math.random()});
  const P=Array.from({length:N},()=>mk(1));
  function draw(p){const s=p.s;x.beginPath();
