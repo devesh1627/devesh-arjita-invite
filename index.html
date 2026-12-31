@@ -12,13 +12,28 @@
 <meta name="theme-color" content="#2e0f07">
 <!-- Only used when a guest adds the page to the phone home screen: opens it full screen -->
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Kalam:wght@400;700&family=Cormorant+Garamond:wght@500;700&family=Tiro+Devanagari+Hindi&family=Amita:wght@400;700&family=Gotu&family=Kurale&family=Sahitya:wght@400;700&family=Eczar:wght@400;700&family=Playpen+Sans+Deva:wght@400;700&family=Laila:wght@400;700&family=Halant:wght@400;700&family=Sarpanch:wght@400;700&family=Imperial+Script&family=Mea+Culpa&family=Lavishly+Yours&family=Rouge+Script&family=Tangerine:wght@400;700&family=Dynalight&family=Ephesis&family=Great+Vibes&family=Passions+Conflict&family=Luxurious+Script&family=Miss+Fajardose&family=Updock&family=Love+Light&family=Cherish&family=Ruthie&family=Lovers+Quarrel&family=Beau+Rivage&family=MonteCarlo&family=Italianno&family=Bpmf&family=Zhi+Kai+Std&family=Noto+Serif+Dives+Akuru&family=Noto+Sans+Math&family=Noto+Sans&family=SignWriting&family=Hind+Mysuru&display=swap" rel="stylesheet">
+<!-- ===== FONTS (Google Fonts, free; need internet). Every font below is IMPORTED so you can use its name in the STYLE CONTROL PANEL at any time. A font only downloads when the page actually uses it. ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Fonts used on the page now (and a Hindi-capable fallback) -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<!-- HINDI-capable fonts (they also contain English letters and digits): Amita, Gotu, Kurale, Sahitya, Eczar, Playpen Sans Deva, Laila, Halant, Sarpanch, Google Sans, Poppins, Kripa, Rajdhani, Sumana, Rozha One, Tiro Devanagari Hindi, Tillana, Glegoo, Arya, Vesper Libre, Ranga -->
+<link href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Gotu&family=Kurale&family=Sahitya:wght@400;700&family=Eczar:wght@400;700&family=Playpen+Sans+Deva:wght@400;700&family=Laila:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Halant:wght@400;700&family=Sarpanch:wght@400;700&family=Google+Sans&family=Poppins:wght@400;700&family=Kripa:wght@400;700&family=Rajdhani:wght@400;700&family=Sumana:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi&family=Tillana:wght@400;700&family=Glegoo:wght@400;700&family=Arya:wght@400;700&family=Vesper+Libre:wght@400;700&family=Ranga:wght@400;700&display=swap" rel="stylesheet">
+<!-- ENGLISH fonts: Imperial Script, Mea Culpa, Lavishly Yours, Rouge Script, Tangerine, Dynalight, Ephesis, Great Vibes, Passions Conflict, Luxurious Script, Miss Fajardose, Updock, Love Light, Cherish, Ruthie, Lovers Quarrel, Beau Rivage, MonteCarlo, Italianno, Bpmf Zihi Kai Std, Noto Serif Dives Akuru, Noto Sans Math, Noto Sans SignWriting, Hind Mysuru, Playfair Display, Mulish, Spectral, Savate, Texturina, Amarna, Labrada, Rancho -->
+<link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Mea+Culpa&family=Lavishly+Yours&family=Rouge+Script&family=Tangerine:wght@400;700&family=Dynalight&family=Ephesis&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Passions+Conflict&family=Luxurious+Script&family=Miss+Fajardose&family=Updock&family=Love+Light&family=Cherish&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Ruthie&family=Lovers+Quarrel&family=Beau+Rivage&family=MonteCarlo&family=Italianno&family=Bpmf+Zihi+Kai+Std&family=Noto+Serif+Dives+Akuru&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Math&family=Noto+Sans+SignWriting&family=Hind+Mysuru:wght@400;700&family=Playfair+Display:wght@400;700&family=Mulish:wght@400;700&family=Spectral:wght@400;700&family=Savate:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Texturina&family=Amarna:wght@400;700&family=Labrada:wght@400;700&family=Rancho&display=swap" rel="stylesheet">
+<!-- To add another font: add one more <link> with &family=Font+Name (spaces become +), then use the name in the panel. -->
 
 <!--
 =====================================================================
  FILES THIS PAGE NEEDS (keep this folder structure, same as index.html)
    images/envelope-flap.webp   images/envelope-pocket.webp
-   images/border.jpg           images/ganeshji.webp           images/moment-1.jpg … moment-4.jpg
+   images/border_1.webp (TOP art, transparent)   images/border_2.webp (BOTTOM art, transparent)   images/border_3.jpg (THEME / background, opaque)
+   images/ganeshji.webp   images/moment-1.jpg … moment-4.jpg
    music/track_1.mp3 (intro, plays during the envelope opening)
    music/track_2.mp3 (main, loops after the invitation appears)
 =====================================================================
@@ -26,71 +41,77 @@
 <style>
 /* =====================================================================
    STYLE CONTROL PANEL  — change fonts / sizes / colours / bold / italic here
-   Each text type has: -f font, -s size, -c colour, -w weight (400 normal, 700 bold), -i style (normal / italic)
+   Every text type has TWO lines: the first for ENGLISH, the second for HINDI (the Hindi twins end in -hf, -hs, -hc, -hw, -hi).
+     -f font   -s size   -c colour   -w weight (400 normal, 700 bold)   -i style (normal / italic)
+   When the page language is Hindi, the Hindi values automatically replace the English ones (see the HINDI MODE block below).
    Underline: only section headlines use one; set --hd-line:none to remove it.
    ===================================================================== */
 :root{
- --ink:#4A1F10; --gold:#B8862B; --accent:#A8324A; --sub:#6B4A2A; --pk:#eea407;          /* main theme colours; --pk = envelope-pocket colour: fills gaps in the envelope and any space above the border on tall phones */
- --script:'Dancing Script','Sarpanch',cursive;                                 /* calligraphy look (Sarpanch covers Hindi) */
+ --ink:#4A1F10; --gold:#B8862B; --accent:#A8324A; --sub:#6B4A2A; --pk:#eea407;          /* main theme colours; --pk = envelope-pocket colour: fills gaps in the envelope */
+ --top:10; --bot:12; --fade:6;   /* free space kept at the TOP and BOTTOM of the screen, in % of the screen height: text slides into it and disappears gently (--fade = softness in %). Ganesh starts just below the top space. */
+ --script:'Dancing Script','Sarpanch',cursive;                                 /* calligraphy look */
  --serif:'Cormorant Garamond','Tiro Devanagari Hindi',serif;               /* plain elegant look */
- --dev:'Amita','Tiro Devanagari Hindi',serif;                                       /* Hindi default */
- /* Shri Ganeshay Namah        */ --gn-f:var(--dev);   --gn-s:18px; --gn-c:var(--gold);  --gn-w:400; --gn-i:normal;
- /* Section headlines          */ --hd-f:var(--script);--hd-s:30px; --hd-c:var(--ink);   --hd-w:700; --hd-i:normal; --hd-line:2px solid var(--gold);
- /* Invitation lines           */ --ln-f:var(--script);--ln-s:21px; --ln-c:var(--ink);   --ln-w:500; --ln-i:normal;
- /* Bride & groom names        */ --nm-f:var(--script);--nm-s:40px; --nm-c:var(--ink);   --nm-w:700; --nm-i:normal;
- /* "&" and "weds"             */ --am-f:var(--script);--am-s:28px; --am-c:var(--accent);--am-w:700; --am-i:normal;
- /* Date, day, venue           */ --dt-f:var(--serif); --dt-s:22px; --dt-c:var(--ink);   --dt-w:700; --dt-i:normal;
- /* Address, parents, small    */ --sm-f:var(--serif); --sm-s:17px; --sm-c:var(--sub);   --sm-w:500; --sm-i:normal;
- /* Buttons                    */ --bt-f:var(--serif); --bt-s:15px; --bt-c:#fff; --bt-bg:linear-gradient(#c8903a,#9a6a1b);
- /* Countdown numbers          */ --cd-f:var(--serif); --cd-s:24px; --cd-c:var(--ink);   --cd-w:700;
- /* Envelope-screen texts      */ --ev-f:var(--script);--ev-s:24px; --ev-c:#4A1F10;      --ev-w:700; --ev-i:normal;
- /* Envelope title (Wedding Invitation) */ --wi-s:21px; --wi-c:var(--accent);
- /* Envelope bottom texts: hosted by / host name / family / address */ --hb-s:16px; --hn-s:21px; --hn-c:var(--accent); --hf-s:19px; --ha-s:15px;
- /* "Swipe up to open" hint     */ --sw-s:17px; --sw-c:#4A1F10;
- /* Event card headings (celebrations) */ --eh-s:23px; --eh-c:var(--accent);
- /* Host family list (Delighted to Welcome You) */ --hl-s:24px; --hl-c:var(--ink);
+ --dev:'Tiro Devanagari Hindi',serif;                                       /* Devanagari */
+ /* Shri Ganeshay Namah                EN */ --gn-f:'Amita','Tiro Devanagari Hindi',serif; --gn-s:18px; --gn-c:var(--gold); --gn-w:400; --gn-i:normal;
+ /*                                    HI */ --gn-hf:'Amita','Tiro Devanagari Hindi',serif; --gn-hs:18px; --gn-hc:var(--gold); --gn-hw:400; --gn-hi:normal;
+ /* Section headlines                  EN */ --hd-f:var(--script); --hd-s:30px; --hd-c:var(--ink); --hd-w:700; --hd-i:normal; --hd-line:2px solid var(--gold);
+ /*                                    HI */ --hd-hf:'Sahitya','Tiro Devanagari Hindi',serif; --hd-hs:30px; --hd-hc:var(--ink); --hd-hw:700; --hd-hi:normal;
+ /* Invitation lines                   EN */ --ln-f:var(--script); --ln-s:21px; --ln-c:var(--ink); --ln-w:500; --ln-i:normal;
+ /*                                    HI */ --ln-hf:'Arya','Tiro Devanagari Hindi',serif; --ln-hs:21px; --ln-hc:var(--ink); --ln-hw:500; --ln-hi:normal;
+ /* Bride & groom names                EN */ --nm-f:var(--script); --nm-s:40px; --nm-c:var(--ink); --nm-w:700; --nm-i:normal;
+ /*                                    HI */ --nm-hf:'Amita','Tiro Devanagari Hindi',serif; --nm-hs:40px; --nm-hc:var(--ink); --nm-hw:700; --nm-hi:normal;
+ /* "&" and "weds"                     EN */ --am-f:var(--script); --am-s:28px; --am-c:var(--accent); --am-w:700; --am-i:normal;
+ /*                                    HI */ --am-hf:'Eczar','Tiro Devanagari Hindi',serif; --am-hs:28px; --am-hc:var(--accent); --am-hw:700; --am-hi:normal;
+ /* Date, day, venue                   EN */ --dt-f:'Imperial Script','Cormorant Garamond',serif; --dt-s:22px; --dt-c:var(--ink); --dt-w:700; --dt-i:normal;
+ /*                                    HI */ --dt-hf:'Amita','Tiro Devanagari Hindi',serif; --dt-hs:22px; --dt-hc:var(--ink); --dt-hw:700; --dt-hi:normal;
+ /* Address, parents, small text       EN */ --sm-f:'Lovers Quarrel','Cormorant Garamond',serif; --sm-s:17px; --sm-c:var(--sub); --sm-w:500; --sm-i:normal;
+ /*                                    HI */ --sm-hf:'Lovers Quarrel','Kurale','Tiro Devanagari Hindi',serif; --sm-hs:17px; --sm-hc:var(--sub); --sm-hw:500; --sm-hi:normal;
+ /* Buttons (text)                     EN */ --bt-f:'Noto Sans SignWriting','Cormorant Garamond',serif; --bt-s:15px; --bt-c:#fff; --bt-w:500; --bt-i:normal; --bt-bg:linear-gradient(#c8903a,#9a6a1b);
+ /*                                    HI */ --bt-hf:'Noto Sans SignWriting','Kurale',sans-serif; --bt-hs:15px; --bt-hc:#fff; --bt-hw:500; --bt-hi:normal;
+ /* Countdown numbers                  EN */ --cd-f:'Love Light','Cormorant Garamond',serif; --cd-s:24px; --cd-c:var(--ink); --cd-w:700; --cd-i:normal;
+ /*                                    HI */ --cd-hf:'Love Light','Kurale',serif; --cd-hs:24px; --cd-hc:var(--ink); --cd-hw:700; --cd-hi:normal;
+ /* Envelope-screen texts              EN */ --ev-f:var(--script); --ev-s:24px; --ev-c:#4A1F10; --ev-w:700; --ev-i:normal;
+ /*                                    HI */ --ev-hf:'Kurale','Tiro Devanagari Hindi',serif; --ev-hs:24px; --ev-hc:#4A1F10; --ev-hw:700; --ev-hi:normal;
+ /* Envelope title "Wedding Invitation" EN */ --wi-f:var(--script); --wi-s:21px; --wi-c:var(--accent); --wi-w:700; --wi-i:normal;
+ /*                                    HI */ --wi-hf:'Kurale','Tiro Devanagari Hindi',serif; --wi-hs:21px; --wi-hc:var(--accent); --wi-hw:700; --wi-hi:normal;
+ /* "Swipe up to open" hint            EN */ --sw-f:var(--script); --sw-s:17px; --sw-c:#4A1F10; --sw-w:700; --sw-i:normal;
+ /*                                    HI */ --sw-hf:'Kurale','Tiro Devanagari Hindi',serif; --sw-hs:17px; --sw-hc:#4A1F10; --sw-hw:700; --sw-hi:normal;
+ /* Event card headings (celebrations) EN */ --eh-f:var(--script); --eh-s:23px; --eh-c:var(--accent); --eh-w:700; --eh-i:normal;
+ /*                                    HI */ --eh-hf:'Laila','Tiro Devanagari Hindi',serif; --eh-hs:23px; --eh-hc:var(--accent); --eh-hw:700; --eh-hi:normal;
+ /* Host family names (Delighted to Welcome You) EN */ --hl-f:var(--script); --hl-s:21px; --hl-c:var(--ink); --hl-w:500; --hl-i:normal;
+ /*                                    HI */ --hl-hf:'Kurale','Tiro Devanagari Hindi',serif; --hl-hs:21px; --hl-hc:var(--ink); --hl-hw:500; --hl-hi:normal;
+ /* Envelope bottom texts EN: hosted by / host name / family / address */ --eb-f:var(--script); --eb-w:700; --eb-i:normal; --hb-s:16px; --hn-s:21px; --hn-c:var(--accent); --hf-s:19px; --ha-s:15px;
+ /*                              HI */ --eb-hf:'Kurale','Tiro Devanagari Hindi',serif; --eb-hw:700; --eb-hi:normal; --hb-hs:16px; --hn-hs:21px; --hn-hc:var(--accent); --hf-hs:19px; --ha-hs:15px;
  /* Optional fancy heading underline (see guide); keep none for a plain line */ --hd-img:none;
 }
-/* Hindi typography: Amita for general copy, Gotu for names, Kurale for envelope copy.
-   English typography remains on the original Dancing Script / Cormorant Garamond / Kalam stacks. */
-html[lang="hi"] .t-gn,
-html[lang="hi"] .t-hd,
-html[lang="hi"] .t-ln,
-html[lang="hi"] .t-am,
-html[lang="hi"] .t-dt,
-html[lang="hi"] .t-sm,
-html[lang="hi"] .hl,
-html[lang="hi"] .c h3,
-html[lang="hi"] .ch,
-html[lang="hi"] .cd div,
-html[lang="hi"] .bn a,
-html[lang="hi"] .bn button,
-html[lang="hi"] input,
-html[lang="hi"] textarea,
-html[lang="hi"] .st{font-family:'Sahitya','Tiro Devanagari Hindi',serif}
-html[lang="hi"] .t-nm,
-html[lang="hi"] .hl,
-html[lang="hi"] .hn{font-family:'Gotu','Tiro Devanagari Hindi',sans-serif}
-html[lang="hi"] .t-ev,
-html[lang="hi"] .wi{font-family:'Kurale','Tiro Devanagari Hindi',serif}
-html[lang="hi"] .t-ev .t-nm,
-html[lang="hi"] .pair .t-nm{font-family:'Gotu','Tiro Devanagari Hindi',sans-serif}
-/* Date/time/countdown numerals use Latin digits in both languages so Imperial Script can render them.
-   Hindi words still fall back to Amita; Imperial Script has no Devanagari glyphs. */
-html[lang="en"] .t-date,
-html[lang="en"] .cd b{font-family:'Imperial Script','Cormorant Garamond',serif}
-html[lang="hi"] .t-date,
-html[lang="hi"] .cd b{font-family:'Imperial Script','Amita','Tiro Devanagari Hindi',serif;font-variant-numeric:lining-nums}
+/* ---------- HINDI MODE: when the page language is Hindi, each English value is replaced by its Hindi twin ---------- */
+html[lang="hi"]{
+ --gn-f:var(--gn-hf);--gn-s:var(--gn-hs);--gn-c:var(--gn-hc);--gn-w:var(--gn-hw);--gn-i:var(--gn-hi);
+ --hd-f:var(--hd-hf);--hd-s:var(--hd-hs);--hd-c:var(--hd-hc);--hd-w:var(--hd-hw);--hd-i:var(--hd-hi);
+ --ln-f:var(--ln-hf);--ln-s:var(--ln-hs);--ln-c:var(--ln-hc);--ln-w:var(--ln-hw);--ln-i:var(--ln-hi);
+ --nm-f:var(--nm-hf);--nm-s:var(--nm-hs);--nm-c:var(--nm-hc);--nm-w:var(--nm-hw);--nm-i:var(--nm-hi);
+ --am-f:var(--am-hf);--am-s:var(--am-hs);--am-c:var(--am-hc);--am-w:var(--am-hw);--am-i:var(--am-hi);
+ --dt-f:var(--dt-hf);--dt-s:var(--dt-hs);--dt-c:var(--dt-hc);--dt-w:var(--dt-hw);--dt-i:var(--dt-hi);
+ --sm-f:var(--sm-hf);--sm-s:var(--sm-hs);--sm-c:var(--sm-hc);--sm-w:var(--sm-hw);--sm-i:var(--sm-hi);
+ --bt-f:var(--bt-hf);--bt-s:var(--bt-hs);--bt-c:var(--bt-hc);--bt-w:var(--bt-hw);--bt-i:var(--bt-hi);
+ --cd-f:var(--cd-hf);--cd-s:var(--cd-hs);--cd-c:var(--cd-hc);--cd-w:var(--cd-hw);--cd-i:var(--cd-hi);
+ --ev-f:var(--ev-hf);--ev-s:var(--ev-hs);--ev-c:var(--ev-hc);--ev-w:var(--ev-hw);--ev-i:var(--ev-hi);
+ --wi-f:var(--wi-hf);--wi-s:var(--wi-hs);--wi-c:var(--wi-hc);--wi-w:var(--wi-hw);--wi-i:var(--wi-hi);
+ --sw-f:var(--sw-hf);--sw-s:var(--sw-hs);--sw-c:var(--sw-hc);--sw-w:var(--sw-hw);--sw-i:var(--sw-hi);
+ --eh-f:var(--eh-hf);--eh-s:var(--eh-hs);--eh-c:var(--eh-hc);--eh-w:var(--eh-hw);--eh-i:var(--eh-hi);
+ --hl-f:var(--hl-hf);--hl-s:var(--hl-hs);--hl-c:var(--hl-hc);--hl-w:var(--hl-hw);--hl-i:var(--hl-hi);
+ --eb-f:var(--eb-hf);--eb-w:var(--eb-hw);--eb-i:var(--eb-hi);--hb-s:var(--hb-hs);--hn-s:var(--hn-hs);--hn-c:var(--hn-hc);--hf-s:var(--hf-hs);--ha-s:var(--ha-hs);
+}
 .t-gn{font:var(--gn-i) var(--gn-w) var(--gn-s)/1.3 var(--gn-f);color:var(--gn-c)}
 .t-hd{font:var(--hd-i) var(--hd-w) var(--hd-s)/1.2 var(--hd-f);color:var(--hd-c);display:inline-block;border-bottom:var(--hd-line);border-image:var(--hd-img);padding:0 4px 3px;margin:0 0 14px}
-.wi{font-size:var(--wi-s);color:var(--wi-c);margin-bottom:8px}   /* "Wedding Invitation" on the flap */
+.wi{font-family:var(--wi-f);font-weight:var(--wi-w);font-style:var(--wi-i);font-size:var(--wi-s);color:var(--wi-c);margin-bottom:8px}   /* "Wedding Invitation" on the flap */
 .t-ln{font:var(--ln-i) var(--ln-w) var(--ln-s)/1.35 var(--ln-f);color:var(--ln-c)}
 .t-nm{font:var(--nm-i) var(--nm-w) var(--nm-s)/1.35 var(--nm-f);color:var(--nm-c)}
 .t-am{font:var(--am-i) var(--am-w) var(--am-s)/1.35 var(--am-f);color:var(--am-c)}
 .t-dt{font:var(--dt-i) var(--dt-w) var(--dt-s)/1.3 var(--dt-f);color:var(--dt-c)}
 .t-sm{font:var(--sm-i) var(--sm-w) var(--sm-s)/1.35 var(--sm-f);color:var(--sm-c)}
 .t-ev{font:var(--ev-i) var(--ev-w) var(--ev-s)/1.25 var(--ev-f);color:var(--ev-c)}
-.hb{font-size:var(--hb-s)}.hn{font-size:var(--hn-s);color:var(--hn-c)}.hf{font-size:var(--hf-s)}.ha{font-size:var(--ha-s)}   /* envelope bottom texts */
+.hb,.hn,.hf,.ha{font-family:var(--eb-f);font-weight:var(--eb-w);font-style:var(--eb-i)}.hb{font-size:var(--hb-s)}.hn{font-size:var(--hn-s);color:var(--hn-c)}.hf{font-size:var(--hf-s)}.ha{font-size:var(--ha-s)}   /* envelope bottom texts */
 
 /* ---------- Page frame: fixed phone-width columns (.col, never wider than 430px) + ONE normal page scroll, so the browser's top and bottom bars can collapse ---------- */
 *{box-sizing:border-box}
@@ -103,26 +124,30 @@ p{margin:.3em 0}
 /* ---------- Divider mark between sections (SVG embroidery) ---------- */
 .dv{display:block;width:200px;height:22px;margin:30px auto}
 
-/* ---------- Live invitation: border fixed behind, text in normal page flow in front ---------- */
-:root{--bd:url(images/border.jpg)}
-.bgl{position:absolute;inset:0;background:var(--bd) center bottom/100% auto no-repeat var(--pk)}   /* border: fitted to the width, pinned to the BOTTOM; space left above on tall phones is filled with the envelope-pocket colour --pk */
+/* ---------- Live invitation: the THREE background pieces fixed behind, text in normal page flow in front ---------- */
+.bgl{position:absolute;inset:0;overflow:hidden}   /* one copy of the 3-piece background; the script fills each .bgl from <template id="bgt"> */
+.bgl img{position:absolute;left:0;width:100%;display:block}   /* every piece is fitted to the page width */
+.bgl .b3{bottom:0;height:auto;min-height:100%}   /* border_3 = theme: pinned to the BOTTOM, fitted to the width, stretches only as much as needed to reach the top of any screen */
+.bgl .b2{bottom:0;height:auto}   /* border_2 = bottom art, pinned to the bottom */
+.bgl .b1{top:0;height:auto}   /* border_1 = top art, pinned to the top, drawn above border_2 */
 .wrap{position:relative;z-index:1;width:min(100vw,430px);margin:0 auto;container-type:inline-size}   /* the invitation text is part of the normal page: the page itself scrolls */
-.pad{padding:0 19% 130px;text-align:center}   /* text stays 19% away from the side flowers (change 19% to adjust) */
-#bg{z-index:0}
-.ov{z-index:2;pointer-events:none;opacity:var(--f,0);-webkit-mask-image:linear-gradient(#000 7%,transparent 16%);mask-image:linear-gradient(#000 7%,transparent 16%)}   /* top copy of the border over the text; --f (set by the script) is 0 at the top of the page and 1 after scrolling, so Ganesh is not covered at the start */
-.ov.bt{opacity:1;-webkit-mask-image:linear-gradient(transparent 84%,#000 93%);mask-image:linear-gradient(transparent 84%,#000 93%)}   /* bottom copy: text slides beneath the rangoli */
-#sp{display:none}body.intro #sp{display:block;height:170vh}body.intro #sc{display:none}   /* during the envelope the page is just a tall spacer to scroll */
-.hl{font:var(--nm-i) var(--nm-w) var(--hl-s)/1.5 var(--nm-f);color:var(--hl-c);margin:4px 0}   /* names in the host list (section 9) */
+.pad{padding:calc(var(--top)*1dvh) 19% 130px;text-align:center}   /* top padding = the free space at the top (Ganesh starts below it); text stays 19% away from the sides (change 19% to adjust) */
+#bk{z-index:0;background:var(--pk)}#bg{z-index:0}
+.ov{z-index:2;pointer-events:none;opacity:var(--f,0);-webkit-mask-image:linear-gradient(#000 calc(var(--top)*1%),transparent calc((var(--top) + var(--fade))*1%));mask-image:linear-gradient(#000 calc(var(--top)*1%),transparent calc((var(--top) + var(--fade))*1%))}   /* top copy of the background painted over the text: text fades out gently as it goes up into the top free space; --f (set by the script) is 0 at the top of the page so Ganesh is untouched */
+.ov.bt{opacity:1;-webkit-mask-image:linear-gradient(transparent calc((100 - var(--bot) - var(--fade))*1%),#000 calc((100 - var(--bot))*1%));mask-image:linear-gradient(transparent calc((100 - var(--bot) - var(--fade))*1%),#000 calc((100 - var(--bot))*1%))}   /* bottom copy: text appears gently above the bottom free space */
+#sp{display:none}body.intro #sp{display:block;height:170vh}body.intro #sc{position:fixed;top:0;left:0;right:0;height:100dvh;overflow:hidden}   /* during the envelope the page is just a tall spacer to scroll; the invitation waits (fixed) behind the envelope */
+body.intro .rvl{opacity:var(--rv,0);translate:0 calc((1 - var(--rv,0))*18dvh)}   /* the invitation fades in and rises from the bottom while the pocket slides away; --rv (0 to 1) is set by the script */
+.hl{font:var(--hl-i) var(--hl-w) var(--hl-s)/1.5 var(--hl-f);color:var(--hl-c);margin:4px 0}   /* names in the host list (section 9) */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
 .c{background:rgba(255,247,224,.62);border:1px solid rgba(184,134,43,.55);border-radius:16px;padding:14px 12px;margin:14px 0}
 .c h3{margin:0 0 4px;font:700 23px/1.2 var(--script);color:var(--ink)}
-.c h3.eh{font:700 var(--eh-s)/1.2 var(--script);color:var(--eh-c)}   /* event card headings */
+.c h3.eh{font:var(--eh-i) var(--eh-w) var(--eh-s)/1.2 var(--eh-f);color:var(--eh-c)}   /* event card headings */
 .pair{display:flex;flex-direction:column;align-items:center;gap:10px;margin:6px 0}      /* bride / & / groom stacked */
 .bn{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:8px}
-.bn a,.bn button,.bt2{font:500 var(--bt-s) var(--bt-f);color:var(--bt-c);background:var(--bt-bg);border:0;border-radius:20px;padding:7px 13px;text-decoration:none;cursor:pointer;display:inline-block}
+.bn a,.bn button,.bt2{font:var(--bt-i) var(--bt-w) var(--bt-s)/1.2 var(--bt-f);color:var(--bt-c);background:var(--bt-bg);border:0;border-radius:20px;padding:7px 13px;text-decoration:none;cursor:pointer;display:inline-block}
 .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .cd div{background:rgba(255,247,224,.7);border:1px solid rgba(184,134,43,.55);border-radius:10px;padding:8px 0;font:500 12px var(--serif);color:var(--ink)}
-.cd b{display:block;font:var(--cd-w) var(--cd-s) var(--cd-f);color:var(--cd-c)}
+.cd b{display:block;font:var(--cd-i) var(--cd-w) var(--cd-s) var(--cd-f);color:var(--cd-c)}
 .ph{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;margin:0 0 16px;border:3px solid var(--gold);border-radius:150px 150px 14px 14px;box-shadow:0 6px 18px rgba(74,31,16,.25)}
 .ch{display:inline-block;margin:3px;padding:7px 12px;border:1px solid var(--gold);border-radius:18px;cursor:pointer;font:500 16px var(--serif);color:var(--ink);user-select:none}
 .ch.a{background:var(--gold);color:#fff}.ch.blk{display:block;margin:6px 0}
@@ -133,18 +158,20 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
 #cv{position:absolute;inset:0;width:100%;height:100%}#ui{z-index:60;pointer-events:none}   /* #cv = falling petals layer; #ui = top layer holding petals and the two round buttons */
 
 /* ---------- Opening envelope (stage): flap pinned to the TOP, pocket pinned to the BOTTOM, both fitted to the width ---------- */
-#st{z-index:50;background:var(--pk);perspective:1400px;perspective-origin:50% 0}   /* layer 4 (bottom): solid pocket colour, fills any gap between flap and pocket */
+#st{z-index:50;perspective:1400px;perspective-origin:50% 0}   /* the envelope stage: its bottom layer is the solid pocket colour #sl */
+#sl{position:absolute;inset:0;background:var(--pk);z-index:0}   /* layer 3 (bottom): solid pocket colour, fills any gap between flap and pocket and fades away so the invitation shows through */
 .ly{position:absolute;left:0;right:0;will-change:transform,opacity}
 .ly>img{display:block;width:100%;height:auto}   /* each picture is scaled to the full width */
-.ly>img.gi{position:absolute;left:50%;top:3.7cqw;width:auto;height:30.5cqw;transform:translateX(-50%)}   /* Ganesh on the start card (same place as in section 1) */
+
 #Lf{top:0;transform-origin:50% 0;z-index:3}   /* layer 1: flap, pinned to the top, turns about its top edge */
 #Lp{bottom:0;z-index:2}                         /* layer 2: pocket, pinned to the bottom */
-#Lc{top:0;bottom:0;z-index:1;overflow:hidden}   /* layer 3: start card = border (pinned bottom) + Ganesh */
+
 .tx{position:absolute;left:8%;right:8%;text-align:center}
 .top{top:12.4cqw}.bot{top:126.2cqw}   /* text positions measured in % of the page width (cqw): .top on the flap, .bot on the pocket */
-.gnm{position:absolute;left:0;right:0;top:35.9cqw;text-align:center}   /* Shri Ganeshay Namah under the Ganesh picture */
-#sw{position:absolute;left:60px;right:60px;top:3.6cqw;text-align:center;z-index:6;opacity:0;pointer-events:none;font-size:var(--sw-s);color:var(--sw-c)}
+
+#sw{position:absolute;left:60px;right:60px;top:3.6cqw;text-align:center;z-index:6;opacity:0;pointer-events:none;font-family:var(--sw-f);font-weight:var(--sw-w);font-style:var(--sw-i);font-size:var(--sw-s);color:var(--sw-c)}
 #sw.on{animation:fd 2s ease-in-out infinite}   /* faded text that appears and goes every 2 seconds */
+#sw.gone{display:none}   /* removed for good a second after the invitation starts */
 @keyframes fd{0%,100%{opacity:0}50%{opacity:.65}}
 @media(prefers-reduced-motion:reduce){#sw.on{animation:none;opacity:.6}}
 </style>
@@ -155,16 +182,21 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
 <path d="M110 5l7 7-7 7-7-7z" fill="#B8862B"/><circle cx="12" cy="12" r="2" fill="#B8862B"/><circle cx="208" cy="12" r="2" fill="#B8862B"/>
 <path id="hv" d="M98 12H62M62 12C56 3 46 3 43 9C40 15 48 17 50 12C52 8 46 7 45 10M43 12H16M62 12c-3 6-9 8-12 6"/><use href="#hv" transform="translate(220) scale(-1 1)"/></g></symbol></svg>
 
-<!-- ================= FIXED BACKGROUND: the border picture, pinned to the bottom and fitted to the width ================= -->
-<div class="col" id="bg"><div class="bgl"></div></div>
+<!-- THE THREE BACKGROUND PIECES (change the file names here). The script copies them into the background and the two fading overlays.
+     Order: border_3 (theme) at the bottom, border_2 (bottom art) above it, border_1 (top art) on top. -->
+<template id="bgt"><img class="b3" src="images/border_3.jpg" alt=""><img class="b2" src="images/border_2.webp" alt=""><img class="b1" src="images/border_1.webp" alt=""></template>
+
+<!-- ================= FIXED BACKGROUND: the three pieces (top art pinned top, bottom art pinned bottom, theme stretched behind) ================= -->
+<div class="col" id="bk"></div>   <!-- plain pocket-coloured backing: shows above the invitation while it rises from the bottom during the opening -->
+<div class="col rvl" id="bg"><div class="bgl"></div></div>
 
 <!-- ================= LIVE INVITATION: part of the normal page, so the browser bars can collapse while scrolling ================= -->
-<main id="sc" class="wrap"><div class="pad">
+<main id="sc" class="wrap rvl"><div class="pad">
 
 <!-- ===== SECTION 1 START: Ganesh art + Shri Ganeshay Namah ===== -->
 <section id="s1">
- <!-- height / top gap are tuned so this lines up exactly with images/card-start.webp -->
- <img src="images/ganeshji.webp" alt="Lord Ganesha" style="display:block;margin:3.7cqw auto 0;height:30.5cqw">
+ <!-- Ganesh starts just below the free space at the top of the screen (--top in the style panel), so it never touches the top art -->
+ <img src="images/ganeshji.webp" alt="Lord Ganesha" style="display:block;margin:2cqw auto 0;height:30.5cqw">
  <p class="t-gn" style="margin-top:1.7cqw" data-t="gn"></p>
  <svg class="dv" style="margin-top:12cqw"><use href="#dv"/></svg>
 </section>
@@ -180,8 +212,8 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
  <p class="t-ln" data-t="to"></p>
  <div class="pair" data-m="&amp;"></div>                       <!-- bride / & / groom -->
  <p class="t-ln" data-t="bl"></p>
- <p class="t-dt t-date" style="margin-top:14px" id="m-dt"></p>      <!-- date & time  (filled from the EVENTS data block) -->
- <p class="t-dt t-date" id="m-dy"></p>                              <!-- day of week -->
+ <p class="t-dt" style="margin-top:14px" id="m-dt"></p>      <!-- date & time  (filled from the EVENTS data block) -->
+ <p class="t-dt" id="m-dy"></p>                              <!-- day of week -->
  <p class="t-dt" id="m-vn"></p>                              <!-- venue -->
  <p class="t-sm" id="m-ad"></p>                              <!-- venue address -->
  <svg class="dv"><use href="#dv"/></svg>
@@ -195,7 +227,7 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
  <p class="t-am" data-t="wd"></p>
  <div class="c"><h3 class="t-nm" style="font-size:30px" data-t="g"></h3><p class="t-sm" data-t="gp"></p></div>
  <h2 class="t-hd" style="margin-top:22px" data-t="cdt"></h2>
- <div class="cd"><div><b class="t-date" id="d">--</b><span data-t="ld"></span></div><div><b class="t-date" id="h">--</b><span data-t="lh"></span></div><div><b class="t-date" id="m">--</b><span data-t="lm"></span></div><div><b class="t-date" id="x">--</b><span data-t="ls"></span></div></div>
+ <div class="cd"><div><b id="d">--</b><span data-t="ld"></span></div><div><b id="h">--</b><span data-t="lh"></span></div><div><b id="m">--</b><span data-t="lm"></span></div><div><b id="x">--</b><span data-t="ls"></span></div></div>
  <svg class="dv"><use href="#dv"/></svg>
 </section>
 <!-- ===== SECTION 3 END ===== -->
@@ -268,9 +300,9 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
 <!-- ===== SECTION 10 END ===== -->
 </div></main>
 
-<!-- Top and bottom copies of the border painted OVER the text: the text appears to slide beneath the drapes (top) and the rangoli (bottom) -->
+<!-- Top and bottom copies of the background painted OVER the text: the text fades out gently into the free space at the top (--top) and appears gently above the free space at the bottom (--bot) -->
 <div class="col ov" id="ot"><div class="bgl"></div></div>
-<div class="col ov bt" id="ob"><div class="bgl"></div></div>
+<div class="col ov bt rvl" id="ob"><div class="bgl"></div></div>
 
 <!-- Intro spacer: while the envelope plays, the page itself is scrollable (this is what makes the browser bars collapse) -->
 <div id="sp"></div>
@@ -282,10 +314,10 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
  <button class="fb" id="lg" style="left:12px">हिं</button><button class="fb" id="mu" style="right:12px">🔊</button>
 </div>
 
-<!-- ================= OPENING ENVELOPE: flap (top) → pocket → start card → solid pocket-coloured background ================= -->
+<!-- ================= OPENING ENVELOPE: flap (top) → pocket → solid pocket-coloured layer. No card image is needed: the invitation itself rises from the bottom as the pocket slides away ================= -->
 <div class="col" id="st">
- <!-- Layer 3: the start card = border (pinned to the bottom) + Ganesh, identical to the start of the live page -->
- <div class="ly" id="Lc"><div class="bgl"></div><img class="gi" src="images/ganeshji.webp" alt=""><p class="gnm t-gn" data-t="gn"></p></div>
+ <!-- Layer 3 (bottom): solid pocket colour (fades away during the opening) -->
+ <div id="sl"></div>
  <!-- Layer 2: envelope pocket (pinned to the bottom, fitted to the width) + "Joyfully hosted by" texts (move with the pocket) -->
  <div class="ly" id="Lp"><img src="images/envelope-pocket.webp" alt="">
   <div class="tx bot"><p class="t-ev hb" data-t="hb"></p><p class="t-ev hn" data-t="hn"></p><p class="t-ev hf" data-t="hf"></p><p class="t-ev ha" data-t="ha"></p></div></div>
@@ -294,7 +326,7 @@ input,textarea{width:100%;font:500 17px var(--serif);padding:8px 10px;margin:5px
   <div class="tx top"><p class="t-hd wi" data-t="wi"></p><div class="pair" data-m="w"></div></div></div>
  <p id="sw" class="t-ev" data-t="sw"></p>   <!-- faded "Swipe up to open" hint (appears 4 s after launch) -->
 </div>
-<!-- Layer 4 (bottom) is the solid colour of the #st box itself: the pocket colour --pk fills any gap -->
+<!-- Layer 3 (bottom) is #sl, the solid pocket colour --pk: it fills any gap between flap and pocket -->
 
 <!-- Music: track_1 plays during the opening, track_2 loops afterwards (cross-faded with Web Audio) -->
 <audio id="a1" src="music/track_1.mp3" preload="auto"></audio>
@@ -346,6 +378,7 @@ const SHORT=[['Mehandi / Haldi / Matkor','मेहंदी / हल्दी /
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),z=n=>String(n).padStart(2,'0');
 let L=0,G=2;                                  /* L: 0 English, 1 Hindi; G: guest count */
+$$('.bgl').forEach(e=>e.appendChild($('#bgt').content.cloneNode(true)));   /* fills the background and the two overlays with the three background pieces */
 Object.keys(SHOW).forEach(k=>{if(/^s\d+$/.test(k)&&!SHOW[k]){const e=document.getElementById(k);e&&e.remove()}});   /* hides switched-off sections */
 
 function hosts(){const h=$('#HL');if(h)h.innerHTML=HOST.map(n=>`<p class="hl">${n[L]}</p>`).join('')}   /* builds the host list of section 9 */
@@ -355,7 +388,7 @@ function lang(l){L=l;document.documentElement.lang=l?'hi':'en';
  $$('.pair').forEach(e=>e.innerHTML=`<span class="t-nm">${T.b[L]}</span><span class="t-am">${e.dataset.m=='w'?T.wd[L]:'&amp;'}</span><span class="t-nm">${T.g[L]}</span>`);
  const w=EV[1];if($('#m-dt')){$('#m-dt').textContent=dstr(w,0)+', '+tstr(w);$('#m-dy').textContent=new Date(Date.UTC(...[w.d[0],w.d[1]-1,w.d[2]])).toLocaleDateString(L?'hi-IN':'en-IN',{weekday:'long',timeZone:'UTC'});$('#m-vn').textContent=w.v[L];$('#m-ad').textContent=w.a[L]}
  evs();hosts();$('#lg').textContent=l?'EN':'हिं'}
-const dstr=(e,wk)=>new Date(Date.UTC(e.d[0],e.d[1]-1,e.d[2])).toLocaleDateString(L?'hi-IN-u-nu-latn':'en-IN',wk?{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}:{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const dstr=(e,wk)=>new Date(Date.UTC(e.d[0],e.d[1]-1,e.d[2])).toLocaleDateString(L?'hi-IN':'en-IN',wk?{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}:{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 const tstr=e=>e.t?(L?'शाम ':'')+((e.t[0]%12)||12)+':'+z(e.t[1])+(L?' बजे':' pm'):'';
 
 /* ---------- SECTION 4: event cards + calendar ---------- */
@@ -365,7 +398,7 @@ const nm=e=>e.n[0].replace('&amp;','&')+' - Arjita & Devesh';
 function gcal(e){const[a,b]=when(e);return'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(nm(e))+'&dates='+a+'/'+b+'&location='+encodeURIComponent((e.v[0]+' '+e.a[0]).trim())}
 function dl(i){const e=EV[i],[a,b]=when(e),s=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Invite//EN','BEGIN:VEVENT','UID:'+e.id+'@arjita-devesh','DTSTAMP:'+iso(new Date()),'DTSTART:'+a,'DTEND:'+b,'SUMMARY:'+nm(e),'LOCATION:'+(e.v[0]+' '+e.a[0]).trim().replace(/,/g,'\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
  const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));l.download=e.id+'.ics';l.click()}
-function evs(){const box=$('#E');if(box)box.innerHTML=EV.map((e,i)=>`<div class="c"><h3 class="eh">${e.n[L]}</h3><p class="t-dt t-date" style="font-size:19px">${dstr(e,1)} · ${tstr(e)}</p><p class="t-sm">${e.v[L]||T.at[L]}<br>${e.a[L]}</p><p class="t-sm">${T.dc[L]}: ${e.dr[L]}</p>
+function evs(){const box=$('#E');if(box)box.innerHTML=EV.map((e,i)=>`<div class="c"><h3 class="eh">${e.n[L]}</h3><p class="t-dt" style="font-size:19px">${dstr(e,1)} · ${tstr(e)}</p><p class="t-sm">${e.v[L]||T.at[L]}<br>${e.a[L]}</p><p class="t-sm">${T.dc[L]}: ${e.dr[L]}</p>
  <div class="bn"><a href="${e.m}" target="_blank" rel="noopener">📍 ${T.dr[L]}</a><a href="${gcal(e)}" target="_blank" rel="noopener">📅 ${T.cal[L]}</a><button onclick="dl(${i})">📱 ${T.ics[L]}</button></div></div>`).join('');
  const F=$('#F');if(F){const on=$$('#F .a').map(x=>x.dataset.i);F.innerHTML=EV.map((e,i)=>`<span class="ch ${!on.length||on.includes(''+i)?'a':''}" data-i="${i}">${SHORT[i][L]}</span>`).join('')}}
 
@@ -401,18 +434,19 @@ a1.onerror=a2.onerror=()=>{};   /* missing music file: page still works silently
    OPENING ENVELOPE — driven by the page's own scroll, so the browser's top and bottom bars collapse at the first swipe.
    p = progress 0…1 = how far the visitor has swiped up (scrolled) / half the screen height.
      0 → 0.45  flap swings up and outwards about its top edge and fades
-     0.2 → 1   the card rises from below; 0.45 → 0.8 the pocket slides down and fades; then the live page takes over
+     0.45 → 1  the pocket slides down and fades, the solid colour fades away and the invitation (already waiting behind) fades in and rises from the bottom; then the live page takes over
    Letting go after 30% (or a simple tap) finishes the opening slowly by itself; letting go earlier springs back.
    ===================================================================== */
-const st=$('#st'),Lf=$('#Lf'),Lp=$('#Lp'),Lc=$('#Lc'),sw=$('#sw'),B=document.body;let p=0,busy=false,handed=false,touching=false,fsd=false,hintT,idleT;
+const st=$('#st'),Lf=$('#Lf'),Lp=$('#Lp'),sl=$('#sl'),sw=$('#sw'),B=document.body;let p=0,busy=false,handed=false,touching=false,fsd=false,pgStart=false,hintT,idleT;
 history.scrollRestoration='manual';scrollTo(0,0);   /* always start at the top, even after a reload */
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-function render(p){const f=cl(p/.45),q=cl((p-.45)/.35),c=cl((p-.2)/.8);
+function render(p){const f=cl(p/.45),q=cl((p-.45)/.4),r=cl((p-.45)/.55);
  Lf.style.transform=`rotateX(${f*100}deg)`;Lf.style.opacity=1-cl((f-.3)/.7);            /* FLAP: swings up and OUTWARDS (towards you) and fades */
  Lp.style.transform=`translateY(${q*45}%)`;Lp.style.opacity=1-q;                       /* POCKET: slides down and fades */
- Lc.style.transform=`translateY(${(1-ease(c))*100}%)`}                                   /* CARD: rises from below the screen to its place */
+ sl.style.opacity=1-r;document.documentElement.style.setProperty('--rv',ease(r));       /* solid colour fades away while the invitation fades in and rises from the bottom (--rv: 0 to 1) */
+ if(r>0&&!pgStart){pgStart=true;setTimeout(()=>sw.classList.add('gone'),1000)}}         /* the main page has started: the swipe hint is removed 1 second later and never returns */
 function go(to){busy=true;B.classList.add('lock');const p0=p,dur=800+3200*Math.abs(to-p0),t0=performance.now();(function f(n){const k=cl((n-t0)/dur);p=p0+(to-p0)*ease(k);render(p);if(k<1)requestAnimationFrame(f);else{busy=false;if(to)finish();else{B.classList.remove('lock');scrollTo(0,0);hint()}}})(t0)}
-function hint(){clearTimeout(hintT);hintT=setTimeout(()=>sw.classList.add('on'),4000)}      /* swipe text starts 4 s after launch */
+function hint(){if(pgStart)return;clearTimeout(hintT);hintT=setTimeout(()=>sw.classList.add('on'),4000)}      /* swipe text starts 4 s after launch; never after the main page has started */
 function settle(){if(!handed&&!busy&&!touching&&p>0)go(p>.3?1:0)}      /* finger lifted and scrolling stopped: finish opening, or spring back */
 function finish(){if(handed)return;handed=true;B.classList.remove('intro','lock');scrollTo(0,0);st.style.transition='opacity 1.8s';st.style.opacity=0;setTimeout(()=>st.remove(),1850);
  if(SHOW.music){kick();a2.currentTime=0;a2.play().catch(()=>{});fade(G1,a1,0);fade(G2,a2,1);setTimeout(()=>a1.pause(),FADE*1000+100)}
@@ -420,7 +454,7 @@ function finish(){if(handed)return;handed=true;B.classList.remove('intro','lock'
 /* IMMERSIVE: on touch phones ask for full screen once, at the first touch (Android Chrome hides both bars; iPhone Safari ignores this and relies on the scroll above) */
 function fs(){if(fsd||!SHOW.immersive||!matchMedia('(pointer:coarse)').matches)return;fsd=true;const e=document.documentElement,r=e.requestFullscreen||e.webkitRequestFullscreen;try{const q=r&&r.call(e,{navigationUI:'hide'});q&&q.catch&&q.catch(()=>{})}catch(x){}}
 addEventListener('scroll',()=>{if(handed){document.documentElement.style.setProperty('--f',Math.min(1,scrollY/120));return}   /* after the opening: top fade grows with scrolling */
- if(busy)return;p=cl(scrollY/(innerHeight*.5));render(p);if(p>0){sw.classList.remove('on');clearTimeout(hintT)}
+ if(busy)return;p=cl(scrollY/(innerHeight*.5));render(p);
  clearTimeout(idleT);if(!touching)idleT=setTimeout(settle,160)},{passive:true});
 addEventListener('touchstart',()=>{touching=true},{passive:true});
 addEventListener('touchend',()=>{touching=false;kick();fs();clearTimeout(idleT);idleT=setTimeout(settle,250)},{passive:true});   /* music starts when the first swipe ends (browser rule) */
